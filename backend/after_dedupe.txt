@@ -1,0 +1,3 @@
+﻿groups total 34 dups {}
+ISIP07 group 3 25 sched 17
+schedule total 587 dup extra 0

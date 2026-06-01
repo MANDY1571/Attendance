@@ -1,0 +1,3 @@
+﻿group 3 students 25 schedule 0 attendance 0
+group 28 students 0 schedule 17 attendance 0
+all dup groups {'22-ёяю-шёшя-07': [3, 28]}

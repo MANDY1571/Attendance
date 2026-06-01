@@ -1,0 +1,15 @@
+﻿.\.venv\Scripts\python.exe : <string>:13: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x s
+eries of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated sin
+ce: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+C:\Users\Ivan\AppData\Local\Temp\ps-script-abd5fa61-eaa2-4811-8366-c350fedd7047.ps1:79 знак:38
++ cd "c:\Users\Ivan\frontend\backend"; .\.venv\Scripts\python.exe -c "
++                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (<string>:13: Le...lche.me/e/b8d9):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+group 22-╤╧╬-├─-01 ╧юэхфхы№эшъ 13.10-14.40 ╧ЁхфяЁшэшьрЄхы№ёър  фх Єхы№эюёЄ№ т ёЇхЁх уюёЄшэшўэ
+group 22-╤╧╬-├─-01 ╧юэхфхы№эшъ 14.50-16.20 ╧ЁхфяЁшэшьрЄхы№ёър  фх Єхы№эюёЄ№ т ёЇхЁх уюёЄшэшўэ
+group 22-╤╧╬-├─-01 ┬ЄюЁэшъ 13.10-14.40 ╧ЁхфяЁшэшьрЄхы№ёър  фх Єхы№эюёЄ№ т ёЇхЁх уюёЄшэшўэ
+SLOT ('╧юэхфхы№эшъ', '09.40-11.10') count 2
+  24 ╨рчЁрсюЄър яЁюуЁрььэ√ї ьюфєыхщ
+  27 ╤шёЄхьэюх яЁюуЁрььшЁютрэшх
